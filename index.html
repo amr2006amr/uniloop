@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#137c68"><meta name="description" content="A student marketplace to pass pre-loved essentials on to their next owner.">
+  <title>Uni Loop — Buy. Sell. Reuse. Repeat.</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css?v=condition-badge-fix-20261206">
+</head>
+<body>
+  <header class="topbar"><a class="brand brand-image" href="#home" aria-label="Uni Loop home"><img src="/assets/logo-uniloop.png" alt="Uni Loop" width="120" height="72"><small>PRE-LOVED CAMPUS MARKET</small></a>
+    <label class="header-search"><span>⌕</span><input type="search" id="header-search" aria-label="Search marketplace" placeholder="Search books, electronics, room essentials…"></label>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#explore" data-nav="explore">Shop</a><a href="#saved" data-nav="saved">Saved <span id="saved-count" class="nav-count">0</span></a><a href="#inbox" data-nav="inbox">Inbox</a></nav>
+    <div class="nav-actions"><a class="button button-primary" href="#sell">＋ Sell an item</a></div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a href="#home" data-nav="home"><span>⌂</span>Home</a><a href="#explore" data-nav="explore"><span>⌕</span>Shop</a><a href="#sell"><span>＋</span>Sell</a><a href="#inbox" data-nav="inbox"><span>✉</span>Inbox</a><a href="#saved" data-nav="saved"><span>♡</span>Saved</a></nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js?v=user-listings-20261207"></script>
+</body>
+</html>
